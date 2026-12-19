@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Image Puzzle Game</h1>
+        <p>Arrange the pieces to complete the image!</p>
+
+        <div class="info">
+            <span>Moves: <b id="moves">0</b></span>
+            <span>Time: <b id="timer">00:00</b></span>
+        </div>
+
+        <div id="puzzle"></div>
+
+        <div class="buttons">
+            <button onclick="shufflePuzzle()">Shuffle</button>
+            <button onclick="restartGame()">Restart</button>
+        </div>
+
+        <h2 id="message"></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
